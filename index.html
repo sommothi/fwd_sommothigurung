@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>200826</title>
+    <style>
+        .Cards {
+            background-color: gold;
+            padding: 20px;
+            display:grid;
+             
+			  gap: 20px;
+              		  
+   
+   
+          }  
+            .Card{
+			     margin: 5px;
+				 border: 2px solid black;
+				 display: flex;	
+                flex-direction: column;
+                justify-content: space-between;
+				
+		}		 
+				@media (max-width: 700px) {
+				.Cards {
+				grid-template-columns: 1fr;
+				  }
+				}
+				
+				@media (max-width: 900px) {
+				.Cards {
+				grid-template-columns: 1fr 1fr 1fr;
+				background-color: silver;
+				  }
+				}
+				
+				
+				 
+    </style>
+</head>
+<body>
+    <div class="Cards">
+        <div class="Card">1
+		<h3>Design</h3>
+		<p>clean layout...</p>
+		</div>
+        <div class="Card">2</div>
+        <div class="Card">3</div>
+		<div class="Card">4</div>
+        <div class="Card">5</div>
+        <div class="Card">6</div>
+    </div>
+</body>
+</html>
